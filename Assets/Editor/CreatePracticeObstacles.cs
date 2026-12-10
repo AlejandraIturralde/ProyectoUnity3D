@@ -3,13 +3,8 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-[InitializeOnLoad]
 public static class CreatePracticeObstacles
 {
-    static CreatePracticeObstacles()
-    {
-        EditorApplication.delayCall += AddObstacles;
-    }
 
     [MenuItem("Practica/Crear 6 obstaculos")]
     public static void AddObstacles()
